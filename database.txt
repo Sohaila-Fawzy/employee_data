@@ -1,0 +1,9 @@
+Employee_ID,Name,Department,Role,Hire_Date,Salary_USD,Status
+E1001,Sara Hassan,Engineering,Backend Developer,2022-03-15,54000,Active
+E1002,Omar Mansour,Finance,Financial Analyst,2021-07-01,48000,Active
+E1003,Nadia Ibrahim,HR,HR Specialist,2023-01-10,41000,Active
+E1004,Karim Ali,Sales,Account Executive,2020-11-20,52000,Active
+E1005,Mona Samir,Operations,Operations Lead,2019-06-05,60000,On Leave
+E1006,Youssef Adel,Engineering,QA Engineer,2024-02-18,43000,Active
+E1007,Salma Tarek,Marketing,Content Strategist,2022-09-12,45000,Active
+E1008,Hossam Reda,IT Support,Systems Administrator,2021-04-25,47000,Inactive
